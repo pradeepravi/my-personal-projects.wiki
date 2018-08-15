@@ -12,7 +12,7 @@ It has other web services to provision the rest of the functionality, like regis
 
 No UI. 
 
-### Tech used:
+**Tech used:**
 1. Spring Web Services
 2. Java/J2EE
 3. Mongo DB - For movie DB
@@ -21,5 +21,20 @@ No UI.
 ## 2. Recommendations Web Site - WIP
 
 This is to provide the actual application that uses the Recommendation Engine to show recommendations
+
+### Tech used:
+1. Angular JS
+2. Boot Strap
+
+## 3. Angular JS + Braintree Play Area
+
+While working on a Payment gateway migration project, I needed to create a POC of what I planned to do so this was created.
+
+### Tech used:
+1. Angular JS 1.5.X
+2. HTML
+3. CSS
+4. Boot Strap
+
 
 
